@@ -1,0 +1,1 @@
+const GOOGLE_SHEETS_WEB_APP_URL = https://script.google.com/macros/s/AKfycbz3iYCRK3kRAeCL8Gh65X9dPPr9ViMOMPjlduB9VnHJJ8YHQ6tOsISUlnPNo83V2_Wu3A/exec
